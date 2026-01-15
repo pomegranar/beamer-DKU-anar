@@ -1,0 +1,133 @@
+---
+title: A Cool Presentaiton About Absolutely Nothing
+author: 
+  - name: Anar Nyambayar
+    url: https://www.anar-n.com/
+    email: anar.nyambayar@duke.edu
+    affiliations:
+      - ref: dku 
+    corresponding: true
+    role: 
+      - conceptualization
+      - slides templating
+    equal-contributor: false
+  # - name: John Doe
+  #   equal-contributor: false
+  #   affiliations: 
+  #     - ref: dku
+  #   corresponding: false
+  #   role: 
+  #     - piggybacking
+format: 
+  beamer:
+    slide-level: 2
+    aspectratio: 169
+    # aspectratio: 32
+    institute: Duke Kunshan University
+    background-image: ./attachments/milad-fakurian-guIl-iEq02k-unsplash.jpg
+    # theme: Boadilla
+    theme: Berlin
+    colortheme: dolphin
+    fonttheme: professionalfonts
+    navigation: horizontal
+    logo: attachments/3colours-vertical.png
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \setmainfont{TeX Gyre Heros}   % Helvetica-like
+        \setsansfont{TeX Gyre Heros}
+        \titlegraphic{
+          \text{Made with \LaTeX, and}
+          \includegraphics[width=0.14\textwidth]{./attachments/quarto.png}
+        }
+
+affiliations: 
+  - id: dku
+    name: Duke Kunshan University
+    city: Kunshan
+    region: Jiangsu
+    country: People's Republic of China
+
+---
+
+# Introduction
+
+## Who we are
+
+We are team #1. 
+
+### Caution! {.alert}
+
+Do [NOT]{.underline} confuse us with team #0. 
+
+## What we're doing
+
+This is the part where we tell you why it's really cool, and how you should totally be interested in our project because it's super meaningful and ~~impactful~~ insightful.
+
+### Example illustration of a possible implementation of our project: {.example}
+
+Look at this strange image:
+
+![Pattern for testing display contrast.](./attachments/Test-Pattern-5-1920x1080-1b10fer.png){width=300}
+
+# Why we're doing it
+
+Just because we thought it would be very nice if we did it, TBH. 
+
+## Pop quiz!
+
+$$
+\text{What is } \sqrt{5^2 \cdot 4} = ?
+$$
+
+. . . 
+
+### Answer 
+$$
+\text{It's } 10.
+$$
+
+## A little comparison 
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+In Python, a terminal print can be accomplished using a simple function:
+
+```python
+print("Hello, world!")
+```
+
+:::
+
+::: {.column width="50%"}
+
+Compared to JavaScript, which requires a method:
+
+```javascript
+console.log("Hello, world!")
+```
+
+:::
+
+
+::::
+
+# About the university 
+
+Duke Kunshan University was established in 2013! 
+
+## About phase 2
+
+Phase 2 was completed in 2023. Designed by Perkins and Will, Phase 2 features an expansion of undergraduate, graduate, and faculty housing, a community center, Sports Complex, the Wuhan-Duke Research Institute, and a library. 
+
+## That's enough of history. 
+
+# Conclusion 
+
+You should totally use this presentation template! 
+
+---
+
+Thank you for your attention!
