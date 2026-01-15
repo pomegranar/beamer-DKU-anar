@@ -21,8 +21,8 @@ author:
 format: 
   beamer:
     slide-level: 2
-    aspectratio: 169
-    # aspectratio: 32
+    # aspectratio: 169
+    aspectratio: 32
     institute: Duke Kunshan University
     background-image: ./attachments/milad-fakurian-guIl-iEq02k-unsplash.jpg
     # theme: Boadilla
